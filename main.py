@@ -1,0 +1,38 @@
+import sys
+
+
+def display_menu():
+    print("\n" + "=" * 30)
+    print("         CHIPIN FIT")
+    print("=" * 30)
+    print("1. Start Daily Check-In")
+    print("2. View Check-In History")
+    print("3. Exit")
+    print("=" * 30)
+
+
+def get_menu_choice():
+    while True:
+        choice = input("Select an option (1-3): ").strip()
+        if choice in ("1", "2", "3"):
+            return choice
+        print("Invalid input. Please enter 1, 2, or 3.")
+
+
+def main():
+    print("Welcome to ChipIn Fit - Chipping in for your own health every day.")
+    while True:
+        display_menu()
+        choice = get_menu_choice()
+
+        if choice == "1":
+            print("\n[Daily Check-In module coming next...]")
+        elif choice == "2":
+            print("\n[History viewer coming next...]")
+        elif choice == "3":
+            print("\nGreat work showing up today. See you tomorrow!")
+            sys.exit(0)
+
+
+if __name__ == "__main__":
+    main()
