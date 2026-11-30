@@ -1,4 +1,5 @@
 import sys
+from checkin import run_checkin
 
 
 def display_menu():
@@ -26,7 +27,7 @@ def main():
         choice = get_menu_choice()
 
         if choice == "1":
-            print("\n[Daily Check-In module coming next...]")
+            entry = run_checkin()
         elif choice == "2":
             print("\n[History viewer coming next...]")
         elif choice == "3":
