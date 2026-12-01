@@ -5,6 +5,7 @@ from recommendations import (
     get_meal_recommendation,
     get_motivation_tip,
 )
+from storage import save_checkin, display_history
 
 
 def display_menu():
@@ -39,8 +40,10 @@ def main():
             tip = get_motivation_tip(entry["stress"])
             print(f"\nBudget Meal Idea:\n{meal}")
             print(f"\nDaily Mindset Tip:\n{tip}")
+            save_checkin(entry)
         elif choice == "2":
             print("\n[History viewer coming next...]")
+            display_history()
         elif choice == "3":
             print("\nGreat work showing up today. See you tomorrow!")
             sys.exit(0)

@@ -1,0 +1,14 @@
+[
+    {
+        "date": "2026-11-30 23:34",
+        "energy": 2,
+        "stress": 8,
+        "minutes": 5
+    },
+    {
+        "date": "2026-11-30 23:38",
+        "energy": 8,
+        "stress": 5,
+        "minutes": 63
+    }
+]
