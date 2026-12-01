@@ -31,3 +31,29 @@ def get_workout_recommendation(energy, minutes):
             )
 
     return f"[{intensity}] {plan}"
+
+def get_meal_recommendation(energy, stress):
+    if stress >= 7:
+        return (
+            "Quick Comfort & Protein: Scrambled eggs on sourdough toast with "
+            "a side of fruit—takes 5 minutes and keeps digestion easy."
+        )
+    elif energy <= 4:
+        return (
+            "Fast Energy Boost: Blended oats with protein powder, peanut butter, "
+            "and a banana for quick, budget-friendly carbs."
+        )
+    else:
+        return (
+            "Balanced Fuel: Ground beef or chicken over white jasmine rice with "
+            "frozen mixed veggies—high protein, low cost, easy prep."
+        )
+
+
+def get_motivation_tip(stress):
+    if stress >= 8:
+        return "High stress today: take 5 slow breaths and just aim to show up. Consistency beats perfection."
+    elif stress >= 5:
+        return "Moderate stress: use your workout to burn off mental tension and reset your head."
+    else:
+        return "Low stress: great day to push your focus and build momentum for the week."

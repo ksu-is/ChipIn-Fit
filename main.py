@@ -1,6 +1,10 @@
 import sys
 from checkin import run_checkin
-from recommendations import get_workout_recommendation
+from recommendations import (
+    get_workout_recommendation,
+    get_meal_recommendation,
+    get_motivation_tip,
+)
 
 
 def display_menu():
@@ -31,6 +35,10 @@ def main():
             entry = run_checkin()
             workout = get_workout_recommendation(entry["energy"], entry["minutes"])
             print(f"\nRecommended Workout:\n{workout}")
+            meal = get_meal_recommendation(entry["energy"], entry["stress"])
+            tip = get_motivation_tip(entry["stress"])
+            print(f"\nBudget Meal Idea:\n{meal}")
+            print(f"\nDaily Mindset Tip:\n{tip}")
         elif choice == "2":
             print("\n[History viewer coming next...]")
         elif choice == "3":
