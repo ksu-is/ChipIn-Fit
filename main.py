@@ -1,5 +1,6 @@
 import sys
 from checkin import run_checkin
+from recommendations import get_workout_recommendation
 
 
 def display_menu():
@@ -28,6 +29,8 @@ def main():
 
         if choice == "1":
             entry = run_checkin()
+            workout = get_workout_recommendation(entry["energy"], entry["minutes"])
+            print(f"\nRecommended Workout:\n{workout}")
         elif choice == "2":
             print("\n[History viewer coming next...]")
         elif choice == "3":
