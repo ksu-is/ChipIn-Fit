@@ -10,5 +10,11 @@
         "energy": 8,
         "stress": 5,
         "minutes": 63
+    },
+    {
+        "date": "2026-12-01 11:44",
+        "energy": 9,
+        "stress": 1,
+        "minutes": 30
     }
 ]
