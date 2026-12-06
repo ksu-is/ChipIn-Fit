@@ -16,5 +16,23 @@
         "energy": 9,
         "stress": 1,
         "minutes": 30
+    },
+    {
+        "date": "2026-12-06 17:53",
+        "energy": 4,
+        "stress": 2,
+        "minutes": 30
+    },
+    {
+        "date": "2026-12-06 17:54",
+        "energy": 10,
+        "stress": 1,
+        "minutes": 5
+    },
+    {
+        "date": "2026-12-06 17:55",
+        "energy": 10,
+        "stress": 1,
+        "minutes": 120
     }
 ]

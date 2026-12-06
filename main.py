@@ -5,7 +5,7 @@ from recommendations import (
     get_meal_recommendation,
     get_motivation_tip,
 )
-from storage import save_checkin, display_history
+from storage import save_checkin, display_history, display_stats
 
 
 def display_menu():
@@ -14,16 +14,17 @@ def display_menu():
     print("=" * 30)
     print("1. Start Daily Check-In")
     print("2. View Check-In History")
-    print("3. Exit")
+    print("3. View Wellness Stats")
+    print("4. Exit")
     print("=" * 30)
 
 
 def get_menu_choice():
     while True:
-        choice = input("Select an option (1-3): ").strip()
-        if choice in ("1", "2", "3"):
+        choice = input("Select an option (1-4): ").strip()
+        if choice in ("1", "2", "3", "4"):
             return choice
-        print("Invalid input. Please enter 1, 2, or 3.")
+        print("Invalid input. Please enter 1, 2, 3, or 4.")
 
 
 def main():
@@ -45,6 +46,8 @@ def main():
             print("\n[History viewer coming next...]")
             display_history()
         elif choice == "3":
+            display_stats()
+        elif choice == "4":
             print("\nGreat work showing up today. See you tomorrow!")
             sys.exit(0)
 
